@@ -1,0 +1,5 @@
+INSTALL19 legal scan of SkyBreak-0.23.0 (2026-10-14 19:37)
+files: 3668; known game hashes: 638; disc files indexed: 939
+per extension: .txt 1331, .h 689, .c 596, .cpp 197, .png 130, .vcxproj 79, .bmp 62, .md 59, (geen) 48, .hpp 47, .m 39, .sh 32, .xml 25, .py 20, .m4 20, .in 19, .cmake 17, .cc 15, .config 15, .inl 13, .mk 11, .java 10, .cmd 8, .am 8, .properties 7, .filters 7, .svg 7, .toml 6, .ttf 6, .sln 6, .cg 6, .actions 6, .parameters 6, .build 6, .pl 5, .wav 5, .ps1 4, .json 4, .bat 4, .ac 4, .plist 4, .ico 3, .mm 3, .gradle 3, .vcproj 3, .js 3, .pbxproj 3, .exe 2, .frag 2, .vert 2, .natvis 2, .os2 2, .w32 2, .freebsd 2, .linux 2, .mingw 2, .rc 2, .s 2, .xcscheme 2, .xcconfig 2, .hint 2, .ai 2, .manifest 1, .fs 1, .vs 1, .mit 1, .dsy 1, .csv 1, .example 1, .sha1 1, .yml 1, .gdb 1, .natstepfilter 1, .pro 1, .jar 1, .guess 1, .sub 1, .minimal 1, .pandora 1, .lbc 1, .exports 1, .mac 1, .strings 1, .icns 1, .rules 1, .def 1, .cur 1, .metal 1, .dat 1, .html 1, .xbm 1, .markdown 1, .hex 1, .mif 1, .info 1, .pdf 1, .storyboard 1, .code-workspace 1, .props 1
+hits: 0
+RESULT PASS (0 game-derived files)
